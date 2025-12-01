@@ -11,6 +11,7 @@ pnpm ci:local
 This executes:
 - `pnpm install` - Install dependencies
 - `pnpm run lint` - Run linter
+- `pnpm run build` - Build project
 - `pnpm run test -- --coverage` - Run tests with coverage
 
 **Time**: ~30 seconds
